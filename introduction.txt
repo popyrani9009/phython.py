@@ -1,0 +1,22 @@
+# Simple Introduction Program
+
+def introduction():
+    name = "Popy"
+    age = 25  # (optional – you can change or remove this)
+    study = "Biotechnology student"
+    hobby = "reading and learning new things"
+
+    print("=== My Introduction ===")
+    print(f"Hello! My name is {name}.")
+    print(f"I am a {study}.")
+    print(f"I enjoy {hobby}.")
+    print("Nice to meet you!")
+
+
+ Output
+
+=== My Introduction ===
+Hello! My name is Popy.
+I am a Biotechnology student.
+I enjoy reading and learning new things.
+Nice to meet you!
